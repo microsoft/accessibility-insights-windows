@@ -1003,7 +1003,7 @@
         <Setter Property="Background" Value="{DynamicResource ResourceKey=ColumnHeaderBGBrush}"/>
         <Setter Property="Foreground" Value="{DynamicResource ResourceKey=ColumnHeaderFGBrush}"/>
         <Setter Property="FontWeight" Value="SemiBold"/>
-        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=SmallTextBlockSize}"/>
+        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=SmallTextSize}"/>
         <Setter Property="Padding" Value="4,0"/>
         <Setter Property="Margin" Value="2"/>
         <Setter Property="Height" Value="24"/>
@@ -1021,7 +1021,6 @@
         <Setter Property="Padding" Value="4,0"/>
         <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
         <Setter Property="Foreground" Value="{DynamicResource ResourceKey=PrimaryFGBrush}"/>
-        <Setter Property="Background" Value="{DynamicResource ResourceKey=DataGridBGGrush}"/>
     </Style>
     <Style TargetType="{x:Type DataGridCell}" x:Key="dgcStyle">
         <Setter Property="FocusVisualStyle" Value="{DynamicResource {x:Static SystemParameters.FocusVisualStyleKey}}"/>
@@ -1089,7 +1088,7 @@
         <Setter Property="Background" Value="{DynamicResource ResourceKey=ButtonBackgroundBrush}"/>
         <Setter Property="BorderThickness" Value="0"/>
         <Setter Property="FocusVisualStyle" Value="{DynamicResource {x:Static SystemParameters.FocusVisualStyleKey}}"/>
-        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=LargeTextBlockSize}"/>
+        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=LargeTextSize}"/>
         <Setter Property="Foreground" Value="{DynamicResource ResourceKey=ButtonLinkFGBrush}"/>
         <Setter Property="Template">
             <Setter.Value>
@@ -1175,7 +1174,7 @@
         <Setter Property="Background" Value="{DynamicResource ResourceKey=ButtonBackgroundBrush}"/>
         <Setter Property="BorderThickness" Value="0"/>
         <Setter Property="FocusVisualStyle" Value="{DynamicResource {x:Static SystemParameters.FocusVisualStyleKey}}"/>
-        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=LargeTextBlockSize}"/>
+        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=LargeTextSize}"/>
         <Setter Property="Foreground" Value="{DynamicResource ResourceKey=PrimaryFGBrush}"/>
         <Setter Property="Template">
             <Setter.Value>
@@ -1199,7 +1198,7 @@
         <Setter Property="FocusVisualStyle" Value="{DynamicResource {x:Static SystemParameters.FocusVisualStyleKey}}"/>
     </Style>
     <Style TargetType="{x:Type TextBlock}" x:Key="TbHeaderFocusable" BasedOn="{StaticResource TbFocusable}">
-        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=LargeTextBlockSize}"/>
+        <Setter Property="FontSize" Value="{DynamicResource ResourceKey=LargeTextSize}"/>
     </Style>
     <Style TargetType="{x:Type TextBlock}" x:Key="TbFocusableCenter" BasedOn="{StaticResource TbFocusable}">
         <Setter Property="FontSize" Value="{DynamicResource StandardTextSize}"/>
