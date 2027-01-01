@@ -6,6 +6,7 @@ using AccessibilityInsights.Extensions.Interfaces.IssueReporting;
 using AccessibilityInsights.SharedUx.FileIssue;
 using AccessibilityInsights.SharedUx.Interfaces;
 using AccessibilityInsights.SharedUx.Telemetry;
+using AccessibilityInsights.SharedUx.Utilities;
 using System;
 using System.IO;
 
@@ -27,7 +28,7 @@ namespace AccessibilityInsights.SharedUx.Controls
                 // Bug already filed, open it in a new window
                 try
                 {
-                    System.Diagnostics.Process.Start(vm.IssueLink.OriginalString);
+                    SafeUrlLauncher.TryLaunch(vm.IssueLink);
                 }
 #pragma warning disable CA1031 // Do not catch general exception types
                 catch (Exception ex)

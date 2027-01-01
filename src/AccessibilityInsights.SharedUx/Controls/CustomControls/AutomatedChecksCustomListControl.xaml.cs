@@ -10,7 +10,6 @@ using AccessibilityInsights.SharedUx.ViewModels;
 using Axe.Windows.Core.Bases;
 using System;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.Linq;
 using System.Windows;
 using System.Windows.Automation;
@@ -172,11 +171,7 @@ namespace AccessibilityInsights.SharedUx.Controls.CustomControls
         private void btnSourceLink_Click(object sender, RoutedEventArgs e)
         {
             var vm = ((Button)sender).Tag as RuleResultViewModel;
-            string urlToLaunch = vm?.URL?.ToString();
-            if (!string.IsNullOrEmpty(urlToLaunch))
-            {
-                Process.Start(urlToLaunch);
-            }
+            SafeUrlLauncher.TryLaunch(vm?.URL);
         }
 
         /// <summary>

@@ -12,7 +12,6 @@ using Axe.Windows.Core.Results;
 using Axe.Windows.Desktop.Utility;
 using System;
 using System.Collections.Generic;
-using System.Diagnostics;
 using System.Globalization;
 using System.Linq;
 using System.Text;
@@ -263,7 +262,7 @@ namespace AccessibilityInsights.SharedUx.ViewModels
 
         public void InvokeHelpLink()
         {
-            Process.Start(new ProcessStartInfo(this.HelpUrl.Url));
+            SafeUrlLauncher.TryLaunch(this.HelpUrl?.Url);
         }
         #endregion
 
@@ -284,7 +283,7 @@ namespace AccessibilityInsights.SharedUx.ViewModels
 
         public void InvokeSnippetLink()
         {
-            Process.Start(new ProcessStartInfo(this.SnippetLink));
+            SafeUrlLauncher.TryLaunch(this.SnippetLink);
         }
         #endregion
 
